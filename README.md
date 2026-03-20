@@ -34,11 +34,25 @@
 md-to-wechat/
 ├── .claude/
 │   └── commands/
-│       └── convert.md      # 转换命令定义（组件库 + 规范）
-├── CLAUDE.md                # Claude Code 项目说明
-├── README.md                # 项目说明
-└── LICENSE                  # MIT 许可证
+│       └── convert.md              # 转换命令定义（组件库 + 规范）
+├── skills/
+│   └── wechat-publish/
+│       ├── SKILL.md                # Claude Code Plugin Skill 定义
+│       └── references/
+│           └── html-format-guide.md  # HTML 格式规范 + 骨架模板
+├── plugin.json                     # Plugin 元数据
+├── CLAUDE.md                       # Claude Code 项目说明
+├── README.md                       # 项目说明
+└── LICENSE                         # MIT 许可证
 ```
+
+## Plugin Skill（`/wechat-publish`）
+
+除 `/convert` 命令外，本项目也提供 Claude Code Plugin Skill，封装了完整的微信内容生产流程（封面图 + 正文 HTML）。
+
+安装方式：将 `skills/` 目录复制到 `~/.claude/plugins/cache/local/wechat-content/1.0.0/`，并在 `~/.claude/settings.json` 的 `enabledPlugins` 中添加 `"wechat-content@local": true`。
+
+详见 `skills/wechat-publish/SKILL.md`。
 
 ## 自定义
 

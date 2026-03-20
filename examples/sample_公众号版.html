@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>如何设计一个好的 API - 公众号版</title>
+</head>
+<body style="margin:0;padding:0;background:#f5f5f5;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;">
+
+<!-- ========== 发布指南区域 ========== -->
+<section style="margin:20px;padding:20px;background:#fffbe6;border:2px dashed #e6a23c;border-radius:8px;">
+  <section style="font-size:16px;font-weight:700;color:#e6a23c;margin:0 0 12px;">发布指南</section>
+  <section style="font-size:14px;line-height:1.8;color:#666;">
+    <section style="margin:0 0 6px;">1. 全选下方正文区域的内容（深色头部到页脚）</section>
+    <section style="margin:0 0 6px;">2. 复制后粘贴到微信公众号编辑器中</section>
+    <section style="margin:0 0 6px;">3. 检查格式是否正常，然后发布即可</section>
+  </section>
+</section>
+
+<!-- ========== 正文区域 ========== -->
+<section style="max-width:375px;margin:0 auto;background:#ffffff;">
+
+  <!-- 深色头部 -->
+  <section style="background:#0d1b2a;padding:40px 24px 32px;color:#fff;">
+    <section style="font-size:11px;letter-spacing:3px;color:rgba(255,255,255,0.5);margin:0 0 16px;">ORIGINAL</section>
+    <section style="font-size:24px;font-weight:700;line-height:1.4;color:#fff;margin:0 0 16px;">如何设计一个好的 API</section>
+    <section style="font-size:13px;color:rgba(255,255,255,0.6);margin:0;">技术随笔 · 软件工程</section>
+  </section>
+
+  <!-- 正文内容区 -->
+  <section style="padding:32px 24px;">
+
+    <!-- PART 01: 前言 -->
+    <section style="margin:0 0 8px;">
+      <section style="font-size:12px;letter-spacing:3px;color:#8a8a7a;margin:0 0 6px;">PART 01</section>
+      <section style="font-size:21px;font-weight:700;color:#0d1b2a;margin:0 0 20px;">前言</section>
+    </section>
+
+    <section style="font-size:16px;line-height:1.9;color:#2c2c2c;margin:0 0 20px;">好的 API 是软件工程中最重要的基础设施之一。一个设计良好的 API 能让开发者<span style="font-weight:700;">快速上手</span>，减少沟通成本，提升整个团队的效率。</section>
+
+    <!-- 引用块 -->
+    <section style="background:#f7f6f3;border-left:4px solid #0d1b2a;padding:18px 20px;margin:0 0 24px;border-radius:0 6px 6px 0;">
+      <section style="font-size:15px;line-height:1.8;color:#555;margin:0;">好的 API 不是功能的堆砌，而是对问题域的深刻理解。设计 API 时，永远站在调用者的角度思考。</section>
+    </section>
+
+    <!-- PART 02: 核心原则 -->
+    <section style="margin:0 0 8px;">
+      <section style="font-size:12px;letter-spacing:3px;color:#8a8a7a;margin:0 0 6px;">PART 02</section>
+      <section style="font-size:21px;font-weight:700;color:#0d1b2a;margin:0 0 20px;">核心原则</section>
+    </section>
+
+    <!-- 子标题：一致性 -->
+    <section style="font-size:18px;font-weight:700;color:#0d1b2a;margin:28px 0 16px;">一致性</section>
+
+    <section style="font-size:16px;line-height:1.9;color:#2c2c2c;margin:0 0 20px;">保持命名、参数顺序、返回格式的一致性。用户学会一个接口后，应该能<span style="font-weight:700;">零成本</span>推断出其他接口的用法。</section>
+
+    <!-- 子标题：最小惊讶原则 -->
+    <section style="font-size:18px;font-weight:700;color:#0d1b2a;margin:28px 0 16px;">最小惊讶原则</section>
+
+    <section style="font-size:16px;line-height:1.9;color:#2c2c2c;margin:0 0 20px;">接口的行为应该符合调用者的直觉。如果一个函数名叫 <span style="font-family:Menlo,Consolas,'Courier New',monospace;font-size:14px;background:#f7f8fa;padding:2px 6px;border-radius:3px;color:#d14;">get_user</span>，它就不应该有修改数据的副作用。</section>
+
+    <!-- PART 03: 实践示例 -->
+    <section style="margin:0 0 8px;">
+      <section style="font-size:12px;letter-spacing:3px;color:#8a8a7a;margin:0 0 6px;">PART 03</section>
+      <section style="font-size:21px;font-weight:700;color:#0d1b2a;margin:0 0 20px;">实践示例</section>
+    </section>
+
+    <section style="font-size:16px;line-height:1.9;color:#2c2c2c;margin:0 0 20px;">下面是一个简洁的 Python API 设计示例：</section>
+
+    <!-- 代码块（不用 pre，用 section + br + nbsp 模拟） -->
+    <section style="background:#f7f8fa;padding:16px;margin:0 0 24px;border-radius:4px;overflow-x:auto;">
+      <section style="font-family:Menlo,Consolas,'Courier New',monospace;font-size:13px;color:#333;line-height:1.7;">
+        <span style="color:#0086b3;">class</span> <span style="color:#445588;font-weight:700;">UserService</span>:<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;<span style="color:#0086b3;">def</span> <span style="color:#990000;font-weight:700;">get_by_id</span>(<span style="color:#445588;">self</span>, <span style="color:#445588;">user_id</span>: <span style="color:#445588;">int</span>) -> <span style="color:#445588;">User</span>:<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color:#999988;font-style:italic;">"""根据 ID 获取用户，不存在则抛出 NotFoundError"""</span><br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;user = <span style="color:#445588;">self</span>.repo.find(user_id)<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color:#0086b3;">if</span> <span style="color:#0086b3;">not</span> user:<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color:#0086b3;">raise</span> <span style="color:#445588;">NotFoundError</span>(<span style="color:#d14;">f"User {user_id} not found"</span>)<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color:#0086b3;">return</span> user
+      </section>
+    </section>
+
+    <!-- PART 04: 常见设计模式对比 -->
+    <section style="margin:0 0 8px;">
+      <section style="font-size:12px;letter-spacing:3px;color:#8a8a7a;margin:0 0 6px;">PART 04</section>
+      <section style="font-size:21px;font-weight:700;color:#0d1b2a;margin:0 0 20px;">常见设计模式对比</section>
+    </section>
+
+    <!-- 表格（用 table，inline 样式） -->
+    <section style="margin:0 0 24px;overflow-x:auto;">
+      <table style="width:100%;border-collapse:collapse;font-size:14px;">
+        <tr>
+          <th style="background:#0d1b2a;color:#fff;padding:12px 10px;border:1px solid #f0eeea;text-align:left;font-weight:700;">模式</th>
+          <th style="background:#0d1b2a;color:#fff;padding:12px 10px;border:1px solid #f0eeea;text-align:left;font-weight:700;">适用场景</th>
+        </tr>
+        <tr>
+          <td style="padding:12px 10px;border:1px solid #f0eeea;color:#2c2c2c;background:#fff;">RESTful</td>
+          <td style="padding:12px 10px;border:1px solid #f0eeea;color:#2c2c2c;background:#fff;">资源型 CRUD 操作</td>
+        </tr>
+        <tr>
+          <td style="padding:12px 10px;border:1px solid #f0eeea;color:#2c2c2c;background:#f7f6f3;">GraphQL</td>
+          <td style="padding:12px 10px;border:1px solid #f0eeea;color:#2c2c2c;background:#f7f6f3;">前端需要灵活查询的场景</td>
+        </tr>
+        <tr>
+          <td style="padding:12px 10px;border:1px solid #f0eeea;color:#2c2c2c;background:#fff;">RPC</td>
+          <td style="padding:12px 10px;border:1px solid #f0eeea;color:#2c2c2c;background:#fff;">内部微服务间的高性能调用</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- PART 05: 设计检查清单 -->
+    <section style="margin:0 0 8px;">
+      <section style="font-size:12px;letter-spacing:3px;color:#8a8a7a;margin:0 0 6px;">PART 05</section>
+      <section style="font-size:21px;font-weight:700;color:#0d1b2a;margin:0 0 20px;">设计检查清单</section>
+    </section>
+
+    <!-- 有序列表（手动模拟，不用 ol/li） -->
+    <section style="margin:0 0 24px;">
+      <section style="font-size:16px;line-height:1.9;color:#2c2c2c;margin:0 0 8px;padding-left:8px;">
+        <span style="display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;background:#0d1b2a;color:#fff;border-radius:50%;font-size:12px;font-weight:700;margin-right:10px;">1</span>命名是否清晰且一致
+      </section>
+      <section style="font-size:16px;line-height:1.9;color:#2c2c2c;margin:0 0 8px;padding-left:8px;">
+        <span style="display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;background:#0d1b2a;color:#fff;border-radius:50%;font-size:12px;font-weight:700;margin-right:10px;">2</span>错误处理是否完善
+      </section>
+      <section style="font-size:16px;line-height:1.9;color:#2c2c2c;margin:0 0 8px;padding-left:8px;">
+        <span style="display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;background:#0d1b2a;color:#fff;border-radius:50%;font-size:12px;font-weight:700;margin-right:10px;">3</span>是否提供了足够的文档和示例
+      </section>
+    </section>
+
+    <!-- PART 06: 常见陷阱 -->
+    <section style="margin:0 0 8px;">
+      <section style="font-size:12px;letter-spacing:3px;color:#8a8a7a;margin:0 0 6px;">PART 06</section>
+      <section style="font-size:21px;font-weight:700;color:#0d1b2a;margin:0 0 20px;">常见陷阱</section>
+    </section>
+
+    <!-- 无序列表（手动模拟，不用 ul/li） -->
+    <section style="margin:0 0 24px;">
+      <section style="font-size:16px;line-height:1.9;color:#2c2c2c;margin:0 0 8px;padding-left:8px;">
+        <span style="display:inline-block;width:6px;height:6px;background:#0d1b2a;border-radius:50%;margin-right:12px;vertical-align:middle;"></span>过度设计：不要为了灵活性牺牲简洁性
+      </section>
+      <section style="font-size:16px;line-height:1.9;color:#2c2c2c;margin:0 0 8px;padding-left:8px;">
+        <span style="display:inline-block;width:6px;height:6px;background:#0d1b2a;border-radius:50%;margin-right:12px;vertical-align:middle;"></span>缺少版本管理：API 变更应向后兼容
+      </section>
+      <section style="font-size:16px;line-height:1.9;color:#2c2c2c;margin:0 0 8px;padding-left:8px;">
+        <span style="display:inline-block;width:6px;height:6px;background:#0d1b2a;border-radius:50%;margin-right:12px;vertical-align:middle;"></span>忽略错误场景：正常路径只占代码的一半
+      </section>
+    </section>
+
+    <!-- PART 07: 总结 -->
+    <section style="margin:0 0 8px;">
+      <section style="font-size:12px;letter-spacing:3px;color:#8a8a7a;margin:0 0 6px;">PART 07</section>
+      <section style="font-size:21px;font-weight:700;color:#0d1b2a;margin:0 0 20px;">总结</section>
+    </section>
+
+    <section style="font-size:16px;line-height:1.9;color:#2c2c2c;margin:0 0 20px;">设计 API 就像设计语言——<span style="font-weight:700;">简洁、一致、可预测</span>是最高准则。花时间在设计阶段，能在维护阶段节省十倍的精力。</section>
+
+  </section>
+
+  <!-- 页脚 -->
+  <section style="background:#f7f6f3;padding:30px 24px;text-align:center;">
+    <section style="font-size:12px;color:#999;margin:0 0 8px;">- END -</section>
+    <section style="font-size:12px;color:#bbb;margin:0;">由 md-to-wechat 工具生成</section>
+  </section>
+
+</section>
+
+</body>
+</html>
